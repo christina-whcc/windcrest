@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#fbf5e8">
 <title>Windcrest Carriage Rides | San Antonio Christmas Lights</title>
 <meta name="description" content="Experience Windcrest's famous Christmas lights on a horse-drawn carriage ride through the Windcrest Light Up.">
 <meta name="keywords" content="Windcrest Christmas lights carriage rides, Windcrest Light Up horse carriage, Windcrest carriage tours, Windcrest Christmas Light Up rides, San Antonio Christmas carriage rides, Windcrest holiday light tours, Christmas carriage rides near me, Windcrest light display tours, Windcrest holiday events, San Antonio festive carriage rides">
@@ -14,6 +15,7 @@
 <meta property="og:url" content="https://windcrestcarriagetours.com/">
 <meta property="og:image" content="https://raw.githubusercontent.com/christina-whcc/windcrest/main/images/carriage-4.jpg">
 
+<link rel="preload" as="image" href="https://raw.githubusercontent.com/christina-whcc/windcrest/main/images/windcrest-christmas-light-tour-horse-and-carriage.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -28,7 +30,7 @@
   --hairline:rgba(201,162,75,.55);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
 body{font-family:'EB Garamond',Georgia,serif;background:var(--cream);color:var(--ink);min-height:100vh;overflow-x:hidden}
 ::selection{background:var(--red);color:#fff}
 h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;letter-spacing:.02em;color:var(--green-deep)}
@@ -39,15 +41,6 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
 /* Nav */
 nav{position:fixed;top:0;width:100%;z-index:1000;background:rgba(251,245,232,.96);backdrop-filter:blur(14px);border-bottom:2px solid var(--gold)}
-nav::after{content:"";position:absolute;left:0;right:0;top:100%;height:20px;pointer-events:none;
-  background:
-   radial-gradient(circle at 12px 11px,var(--red-bright) 5px,transparent 6.5px),
-   radial-gradient(circle at 42px 11px,var(--gold-bright) 5px,transparent 6.5px),
-   radial-gradient(circle at 72px 11px,#2e9e5b 5px,transparent 6.5px),
-   radial-gradient(circle at 102px 11px,#3a86d9 5px,transparent 6.5px);
-  background-size:120px 20px;background-repeat:repeat-x;
-  filter:drop-shadow(0 0 4px rgba(255,214,120,.9));animation:twinkle 2.6s ease-in-out infinite}
-@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.65}}
 .nav-content{max-width:1300px;margin:0 auto;padding:16px 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
 .brand{font-family:'Cormorant Garamond',serif;font-size:1.55rem;letter-spacing:.03em;line-height:1.1;color:var(--green-deep);font-weight:600;white-space:nowrap}
 .brand small{display:block;font-family:'Jost',sans-serif;font-size:.6rem;letter-spacing:.28em;color:var(--red);text-transform:uppercase;margin-top:3px;font-weight:600}
@@ -57,7 +50,7 @@ nav::after{content:"";position:absolute;left:0;right:0;top:100%;height:20px;poin
 .contact-info a:hover{color:var(--red)}
 
 /* Buttons */
-.btn{display:inline-block;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;text-decoration:none;padding:15px 34px;border-radius:999px;transition:all .35s ease;border:2px solid transparent;cursor:pointer}
+.btn{display:inline-block;-webkit-tap-highlight-color:transparent;touch-action:manipulation;font-family:'Jost',sans-serif;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;text-decoration:none;padding:15px 34px;border-radius:999px;transition:all .35s ease;border:2px solid transparent;cursor:pointer}
 .btn-book{background:var(--red);color:#fff;border:2px solid var(--red);box-shadow:0 4px 14px rgba(179,32,46,.28)}
 .btn-book:hover{background:var(--red-bright);border-color:var(--gold-bright);box-shadow:0 8px 26px rgba(179,32,46,.4);transform:translateY(-2px)}
 .btn-nav{padding:11px 24px;font-size:.7rem}
@@ -68,13 +61,8 @@ nav::after{content:"";position:absolute;left:0;right:0;top:100%;height:20px;poin
 
 /* Hero */
 .header-hero{position:relative;height:700px;overflow:hidden;border-bottom:4px solid var(--gold)}
-.header-hero-bg{position:absolute;inset:0;background:url('https://raw.githubusercontent.com/christina-whcc/windcrest/main/images/carriage-4.jpg') center/cover no-repeat;filter:brightness(.82) saturate(1.1)}
+.header-hero-bg{position:absolute;inset:0;background:url('https://raw.githubusercontent.com/christina-whcc/windcrest/main/images/windcrest-christmas-light-tour-horse-and-carriage.jpg') center/cover no-repeat;filter:brightness(.82) saturate(1.1)}
 .header-hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(19,68,41,.82) 0%,rgba(19,68,41,.25) 55%,rgba(179,32,46,.12) 100%)}
-.header-hero::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.85;
-  background-image:radial-gradient(circle,#fff 1.6px,transparent 2.4px),radial-gradient(circle,#fff 1px,transparent 1.8px),radial-gradient(circle,rgba(255,255,255,.8) 2.2px,transparent 3px);
-  background-size:170px 170px,110px 110px,240px 240px;background-position:0 0,40px 60px,90px 20px;
-  animation:snow 22s linear infinite}
-@keyframes snow{to{background-position:30px 900px,0px 700px,60px 1100px}}
 .header-hero-overlay{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:110px 40px 40px}
 .header-hero .eyebrow{margin-bottom:22px;color:#fff;font-size:1.05rem;font-weight:600;letter-spacing:.3em;background:rgba(19,68,41,.72);border:1.5px solid var(--gold-bright);border-radius:999px;padding:10px 26px;text-shadow:none}
 .header-hero h1{font-size:3.8rem;line-height:1.15;max-width:860px;margin-bottom:20px;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.5)}
@@ -163,26 +151,60 @@ footer .legal{margin-top:22px;font-family:'Jost',sans-serif;font-size:.72rem;let
 @media (max-width:900px){
   .carriage-type{grid-template-columns:1fr}
   .carriage-type-visual{border-right:none;border-bottom:2px solid var(--gold);aspect-ratio:4/3}
-  .features{grid-template-columns:1fr 1fr}
+  .features{grid-template-columns:1fr 1fr;gap:16px}
 }
 @media (max-width:768px){
-  .nav-content{padding:14px 20px}
-  .contact-info{display:none}
+  html{scroll-padding-top:64px}
+  nav{border-bottom-width:2px}
+  .nav-content{padding:12px 16px;justify-content:center}
+  .contact-info,.btn-nav{display:none}
+  .brand{font-size:1.2rem;text-align:center}
+  .container{padding:0 18px 40px}
+  .header-hero{height:600px;height:82svh;min-height:540px;max-height:640px}
+  .header-hero-bg{background-position:center 40%}
+  .header-hero-overlay{padding:84px 22px 36px}
+  .header-hero .eyebrow{font-size:.85rem;letter-spacing:.22em;padding:8px 20px;margin-bottom:18px}
+  .header-hero h1{font-size:2.5rem;line-height:1.12;margin-bottom:16px}
+  .header-hero .subtitle{font-size:1.05rem;line-height:1.6;margin-bottom:26px}
+  .hero-ctas{width:100%;max-width:340px;flex-direction:column;gap:12px}
+  .hero-ctas .btn{width:100%;text-align:center;padding:16px 20px}
+  .booking-section{padding:56px 0 6px}
+  .booking-section h2{font-size:2rem;margin:10px 0 16px}
+  .booking-section .lede{font-size:1.08rem;line-height:1.75}
+  .reservation-notice{padding:20px 20px;margin:26px auto;font-size:.98rem}
+  .booking-card{padding:44px 20px 34px;margin-bottom:60px}
+  .booking-card h3{font-size:1.7rem}
+  .section-title{font-size:1.95rem}
+  .section-intro{margin:12px auto 32px;font-size:1.05rem}
+  .carriage-type-copy{padding:30px 22px 34px}
+  .carriage-type h3{font-size:1.75rem}
+  .carriage-type-copy .btn{align-self:stretch!important;text-align:center}
+  .ss-btn{width:40px;height:40px;font-size:1.4rem}
+  .ss-btn.prev{left:10px}.ss-btn.next{right:10px}
+  .video-section{margin-bottom:60px}
+  .features{grid-template-columns:1fr;gap:14px;margin-bottom:60px}
+  .feature-card{padding:28px 24px}
+  .feature-card h3{font-size:1.3rem}
+  .closing{padding:52px 22px 34px;margin-bottom:40px}
+  .closing h3{font-size:1.8rem}
+  .closing .btn{width:100%;text-align:center}
+  footer{padding:36px 18px 20px}
+  .mobile-book-bar{display:flex;position:fixed;bottom:0;left:0;width:100%;z-index:999;background:rgba(251,245,232,.97);border-top:2px solid var(--gold);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));backdrop-filter:blur(10px);box-shadow:0 -4px 16px rgba(30,92,58,.12)}
+  .mobile-book-bar .btn{width:100%;text-align:center;padding:15px 20px}
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+}
+@media (max-width:380px){
   .brand{font-size:1.05rem}
-  .container{padding:0 22px 40px}
-  .header-hero{height:580px}
-  .header-hero h1{font-size:2.4rem}
-  .header-hero .subtitle{font-size:1.05rem}
-  .booking-section{padding:70px 0 10px}
-  .booking-section h2{font-size:2rem}
-  .booking-card{padding:44px 26px}
-  .section-title{font-size:1.9rem}
-  .carriage-type-copy{padding:36px 28px}
-  .features{grid-template-columns:1fr}
-  .closing{padding:50px 24px 36px}
-  .mobile-book-bar{display:flex;position:fixed;bottom:0;left:0;width:100%;z-index:999;background:rgba(251,245,232,.97);border-top:2px solid var(--gold);padding:12px 18px;backdrop-filter:blur(10px)}
-  .mobile-book-bar .btn{width:100%;text-align:center}
-  body{padding-bottom:70px}
+  .header-hero h1{font-size:2.15rem}
+  .header-hero .eyebrow{letter-spacing:.16em}
+  .booking-section h2,.section-title{font-size:1.75rem}
+}
+@media (hover:none){
+  .btn:hover,.square-button:hover,.feature-card:hover{transform:none}
+}
+@media (max-height:480px) and (orientation:landscape){
+  .header-hero{height:auto;min-height:0;max-height:none}
+  .header-hero-overlay{padding:80px 30px 30px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 
@@ -270,10 +292,11 @@ document.addEventListener('click',function(e){
     <div class="carriage-types">
       <article class="carriage-type">
         <div class="carriage-type-visual"><div class="slideshow" aria-roledescription="carousel">
-          <div class="slide active"><img src="https://raw.githubusercontent.com/christina-whcc/windcrest/main/images/carriage-5.jpg" alt="Traditional carriage limo"></div>
+          <div class="slide active"><img src="https://raw.githubusercontent.com/christina-whcc/windcrest/main/images/Windcrest-Texas-Light-Up-Carriage-Ride.jpg" alt="Horse-drawn carriage ride through the Windcrest Light Up"></div>
+          <div class="slide"><img src="https://raw.githubusercontent.com/christina-whcc/windcrest/main/images/carriage-5.jpg" alt="Traditional carriage limo" loading="lazy"></div>
           <div class="slide"><img src="https://raw.githubusercontent.com/christina-whcc/windcrest/main/images/carriage-7.jpg" alt="Traditional carriage limo decorated for the holidays" loading="lazy"></div>
           <button class="ss-btn prev" aria-label="Previous photo">&#8249;</button><button class="ss-btn next" aria-label="Next photo">&#8250;</button>
-          <div class="ss-dots"><span class="dot active"></span><span class="dot"></span></div>
+          <div class="ss-dots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
         </div></div>
         <div class="carriage-type-copy">
           <h3>Traditional Carriage Limo</h3>
